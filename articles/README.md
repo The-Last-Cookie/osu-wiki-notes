@@ -11,7 +11,7 @@ As the osu! wiki may only include official stuff directly supported by osu!, it 
 - news posts
 - issues/pull requests on github
 - changelogs
-- forum threads by peppy, smoogipoo, and ephmeral
+- forum threads by peppy, smoogipoo, and Ephemeral
 - (only) official osu! events
 
 The older history articles can of course be taken as an example for the basic structure and contents of history articles.
@@ -20,7 +20,8 @@ These resources might include stuff not worth mentioning but may still be a good
 
 - osu! recap videos
 - history of osu!
-  - [the history of osu!, i guess](https://www.youtube.com/watch?v=tHBZaT8vjaM)
+  - [osu! History](https://www.youtube.com/playlist?list=PLc6HYfmI5fYaN5cd9zUsRt-D_CJt15un2)
+  - [the entire history of osu!, i guess](https://www.youtube.com/watch?v=tHBZaT8vjaM)
   - [The Evergreen Rhythm Game - History of Osu!](https://www.youtube.com/watch?v=VNCVIWrqWGA)
   - <https://www.youtube.com/watch?v=KJ1mFC3w4D8> (*unavailable*)
 
